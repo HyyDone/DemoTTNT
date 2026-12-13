@@ -1,0 +1,80 @@
+Tìm phòng ở {L} {P}, có {A}.
+Mình cần thuê trọ khu {L} {P} có {A} và {B}
+Bạn tìm giúp mình phòng {L} giá {P} nhé
+Có phòng nào {P} ở {L} không?
+Ở {L} còn trọ có {A} {P} chứ
+Tôi đang kiếm nhà trọ tại {L} ngân sách {P}.
+{L} {P} {A}
+Phòng {A} ở {L} {P}
+Khu vực {L}, chi phí {P}, cần {A}
+Cho xem các phòng {P} bên {L} với
+{P} có thuê được trọ tại {L} không
+Mình ở một mình, muốn tìm phòng {P} quanh {L}, ưu tiên {A}
+Cần phòng cho hai người tại {L} tầm {P}
+Muốn thuê bên {L} có {A} giá {P}
+Xem giúp trọ có {A}, {B} ở {L} với giá {P}
+Phòng trống {L} {P}, có {A} với {B} nha
+{L} có phòng nào giá {P} và có {A} không ạ?
+Tìm giúp em ở {L} mức {P} gần trường
+Ở {L} với {P} tôi có lựa chọn nào
+Nhà trọ {P} kèm {A} khu {L}
+Ngân sách {P}, tìm gần {L} có {A}
+Giới thiệu phòng giá {P} khu vực {L} cần {A}, {B}.
+Cho mình thuê {L} có {A} với {B}, giá {P}
+Xem phòng bên {L}, tiền thuê {P} mỗi tháng
+Tìm trọ có {A} {B} {L} {P}
+Em muốn trọ khu {L} trong khoảng {P} một tháng
+Mình tìm chỗ ở {P}, phải có {A} tại {L}.
+Có {A} và {B} ở {L} {P} không?
+Trọ {L} {P} còn trống không
+Thuê phòng giá {P} ở {L} có sẵn {A}
+{P} tại {L}, thêm {A} giúp mình.
+Tìm chỗ có {A} ở {L}. Tiền phòng {P}.
+{L}, {A}, {B}, {P}
+Ở đâu bên {L} cho thuê {P}
+Có thể tìm cho tôi phòng {L} {P} với {A} được không?
+Gợi ý giúp phòng có {A} tầm {P} tại {L}
+Tôi muốn ở {L} hoặc gần đó, giá {P}
+Mình có {P} cần trọ {L}
+Thuê ở {L} thôi nhé
+{L}
+Chuyển sang {L}
+Đổi khu vực thành {L} đi
+Có phòng nào bên {L} không?
+Tìm phòng ở {L}
+Mình muốn chuyển đến {L}
+Xem cả khu {L} giúp em
+Tăng lên {P}
+{P}
+Giá thuê {P} thôi
+Mình trả được {P} một tháng
+Hạ ngân sách xuống {P} nhé
+Tầm {P} được không bạn
+Đổi giá thành {P}
+Tôi chỉ có {P}.
+Có chỗ nào {P} không
+Cần thêm {A}
+Có {A} và {B} nhé
+{A}
+Bỏ yêu cầu {A}
+Không cần {A} nữa
+Thêm {A} với {B} đi
+Mình thích phòng có {A}, {B}
+Phòng nào có {A}?
+Phải có {A} và có cả {B}
+{A} ở {L}
+Trọ khu {L} có {A} không
+Em cần ở {L}, phải có {A} và {B}
+Nhờ bạn tìm phòng với {A} gần {L}
+Giá {P} có {A}
+Có {A} thì {P} cũng được
+Kiếm phòng {P} với {A} và {B}
+Cần {A}, tiền thuê {P}
+Nhờ tìm phòng trọ
+Chào bạn
+Cảm ơn nhiều
+Bỏ tất cả tiện ích
+Tôi muốn đổi phòng
+Bạn còn phòng trống nào không?
+Cho mình xem danh sách phòng
+Không cần tiện ích nữa

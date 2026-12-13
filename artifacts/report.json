@@ -1,0 +1,1418 @@
+{
+  "split": {
+    "seed": 2026,
+    "groups": {
+      "train": [
+        "G028",
+        "G007",
+        "G042",
+        "G067",
+        "G008",
+        "G046",
+        "G070",
+        "G012",
+        "G060",
+        "G050",
+        "G038",
+        "G062",
+        "G045",
+        "G077",
+        "G027",
+        "G056",
+        "G049",
+        "G009",
+        "G051",
+        "G074",
+        "G073",
+        "G043",
+        "G061",
+        "G069",
+        "G004",
+        "G080",
+        "G018",
+        "G040",
+        "G064",
+        "G003",
+        "G055",
+        "G039",
+        "G034",
+        "G024",
+        "G002",
+        "G020",
+        "G078",
+        "G010",
+        "G030",
+        "G047",
+        "G019",
+        "G035",
+        "G036",
+        "G006",
+        "G022",
+        "G005",
+        "G079",
+        "G033",
+        "G048",
+        "G025",
+        "G052",
+        "G023",
+        "G017",
+        "G026",
+        "G076",
+        "G021"
+      ],
+      "validation": [
+        "G059",
+        "G032",
+        "G044",
+        "G058",
+        "G053",
+        "G068",
+        "G075",
+        "G013",
+        "G037",
+        "G015",
+        "G011",
+        "G001"
+      ],
+      "test": [
+        "G031",
+        "G057",
+        "G063",
+        "G071",
+        "G054",
+        "G072",
+        "G029",
+        "G014",
+        "G066",
+        "G065",
+        "G041",
+        "G016"
+      ]
+    },
+    "counts": {
+      "train": 1124,
+      "validation": 247,
+      "test": 268
+    },
+    "bio_sha256": "c45cb99466fd2544377509828ec5fc72541fdb56fc757b5cd83a83433c04ff89",
+    "validation": {
+      "CRF": [
+        {
+          "c2": 0.01,
+          "f1": 0.9777777777777777,
+          "exact": 0.9068825910931174
+        },
+        {
+          "c2": 0.1,
+          "f1": 0.970048309178744,
+          "exact": 0.8906882591093117
+        },
+        {
+          "c2": 0.5,
+          "f1": 0.970048309178744,
+          "exact": 0.8906882591093117
+        }
+      ],
+      "HMM": [
+        {
+          "alpha": 0.001,
+          "f1": 0.8462255358807083,
+          "exact": 0.5748987854251012
+        },
+        {
+          "alpha": 0.01,
+          "f1": 0.8462255358807083,
+          "exact": 0.5748987854251012
+        },
+        {
+          "alpha": 0.1,
+          "f1": 0.8462255358807083,
+          "exact": 0.5748987854251012
+        }
+      ]
+    },
+    "chosen": {
+      "CRF": {
+        "c2": 0.01,
+        "f1": 0.9777777777777777,
+        "exact": 0.9068825910931174
+      },
+      "HMM": {
+        "alpha": 0.001,
+        "f1": 0.8462255358807083,
+        "exact": 0.5748987854251012
+      }
+    },
+    "models": {
+      "crf.model": "bbb5c2d563188a3f1e9f4412f79074834cc3199f31d8609ddae361882a2fb3fb",
+      "hmm.json": "1464c7cae0a0fd122d6637c0bc637c3f6df31f63f1304cceff27cc7a2790bb81"
+    }
+  },
+  "backend": "MySQL",
+  "system": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.3",
+  "results": {
+    "CRF": {
+      "micro": {
+        "precision": 0.9933774834437086,
+        "recall": 0.9933774834437086,
+        "f1": 0.9933774834437086,
+        "correct": 600,
+        "predicted": 604,
+        "support": 604
+      },
+      "per_type": {
+        "LOCATION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "correct": 162,
+          "predicted": 162,
+          "support": 162
+        },
+        "PRICE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "correct": 162,
+          "predicted": 162,
+          "support": 162
+        },
+        "AMENITY": {
+          "precision": 0.9857142857142858,
+          "recall": 0.9857142857142858,
+          "f1": 0.9857142857142858,
+          "correct": 276,
+          "predicted": 280,
+          "support": 280
+        }
+      },
+      "exact": 0.9850746268656716,
+      "exact_count": 264,
+      "errors": [
+        {
+          "id": "G016-08-0",
+          "text": "Phòng trống Quận 3 tối đa 3,5 triệu, có full nội thất với wifi nha",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "Quận 3"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 35,
+              "text": "tối đa 3,5 triệu"
+            },
+            {
+              "type": "AMENITY",
+              "start": 40,
+              "end": 53,
+              "text": "full nội thất"
+            },
+            {
+              "type": "AMENITY",
+              "start": 58,
+              "end": 62,
+              "text": "wifi"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "Quận 3"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 35,
+              "text": "tối đa 3,5 triệu"
+            },
+            {
+              "type": "AMENITY",
+              "start": 40,
+              "end": 53,
+              "text": "full nội thất"
+            },
+            {
+              "type": "AMENITY",
+              "start": 58,
+              "end": 66,
+              "text": "wifi nha"
+            }
+          ]
+        },
+        {
+          "id": "G016-08-1",
+          "text": "phong trong quan 3 toi da 3,5 trieu, co full noi that voi wifi nha",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "quan 3"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 35,
+              "text": "toi da 3,5 trieu"
+            },
+            {
+              "type": "AMENITY",
+              "start": 40,
+              "end": 53,
+              "text": "full noi that"
+            },
+            {
+              "type": "AMENITY",
+              "start": 58,
+              "end": 62,
+              "text": "wifi"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "quan 3"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 35,
+              "text": "toi da 3,5 trieu"
+            },
+            {
+              "type": "AMENITY",
+              "start": 40,
+              "end": 53,
+              "text": "full noi that"
+            },
+            {
+              "type": "AMENITY",
+              "start": 58,
+              "end": 66,
+              "text": "wifi nha"
+            }
+          ]
+        },
+        {
+          "id": "G016-11-0",
+          "text": "Phòng trống TB tối đa 3.500.000, có thú cưng với wifi nha",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 14,
+              "text": "TB"
+            },
+            {
+              "type": "PRICE",
+              "start": 15,
+              "end": 31,
+              "text": "tối đa 3.500.000"
+            },
+            {
+              "type": "AMENITY",
+              "start": 36,
+              "end": 44,
+              "text": "thú cưng"
+            },
+            {
+              "type": "AMENITY",
+              "start": 49,
+              "end": 53,
+              "text": "wifi"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 14,
+              "text": "TB"
+            },
+            {
+              "type": "PRICE",
+              "start": 15,
+              "end": 31,
+              "text": "tối đa 3.500.000"
+            },
+            {
+              "type": "AMENITY",
+              "start": 36,
+              "end": 44,
+              "text": "thú cưng"
+            },
+            {
+              "type": "AMENITY",
+              "start": 49,
+              "end": 57,
+              "text": "wifi nha"
+            }
+          ]
+        },
+        {
+          "id": "G016-11-1",
+          "text": "phong trong tb toi da 3.500.000, co thu cung voi wifi nha",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 14,
+              "text": "tb"
+            },
+            {
+              "type": "PRICE",
+              "start": 15,
+              "end": 31,
+              "text": "toi da 3.500.000"
+            },
+            {
+              "type": "AMENITY",
+              "start": 36,
+              "end": 44,
+              "text": "thu cung"
+            },
+            {
+              "type": "AMENITY",
+              "start": 49,
+              "end": 53,
+              "text": "wifi"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 14,
+              "text": "tb"
+            },
+            {
+              "type": "PRICE",
+              "start": 15,
+              "end": 31,
+              "text": "toi da 3.500.000"
+            },
+            {
+              "type": "AMENITY",
+              "start": 36,
+              "end": 44,
+              "text": "thu cung"
+            },
+            {
+              "type": "AMENITY",
+              "start": 49,
+              "end": 57,
+              "text": "wifi nha"
+            }
+          ]
+        }
+      ],
+      "median_ms": 0.0323,
+      "rooms": {
+        "correct": 16,
+        "total": 16,
+        "accuracy": 1.0,
+        "cases": [
+          {
+            "text": "Tìm phòng ở Bình Thạnh dưới 4 triệu, có máy lạnh.",
+            "expected": [
+              "BT02"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": true
+              },
+              "amenities": [
+                "AC"
+              ]
+            },
+            "actual": [
+              "BT02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Bình Thạnh tối đa 4 triệu",
+            "expected": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              }
+            },
+            "actual": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Bình Thạnh dưới 4 triệu",
+            "expected": [
+              "BT01",
+              "BT02",
+              "BT06"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": true
+              }
+            },
+            "actual": [
+              "BT01",
+              "BT02",
+              "BT06"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Bình Thạnh từ 3,8 đến 4,5 triệu có máy lạnh và ban công",
+            "expected": [
+              "BT03",
+              "BT04"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "min": 3800000,
+                "max": 4500000
+              },
+              "amenities": [
+                "AC",
+                "BAL"
+              ]
+            },
+            "actual": [
+              "BT03",
+              "BT04"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Go Vap 4tr co may lanh",
+            "expected": [
+              "GV02"
+            ],
+            "criteria": {
+              "area": "GV",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              },
+              "amenities": [
+                "AC"
+              ]
+            },
+            "actual": [
+              "GV02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Gò Vấp dưới 2 triệu",
+            "expected": [],
+            "criteria": {
+              "area": "GV",
+              "price": {
+                "max": 2000000,
+                "exclusive": true
+              }
+            },
+            "actual": [],
+            "ok": true
+          },
+          {
+            "text": "Thủ Đức tối đa 3.500.000 có gác và wifi",
+            "expected": [
+              "TD02",
+              "TD03"
+            ],
+            "criteria": {
+              "area": "TD",
+              "price": {
+                "max": 3500000,
+                "exclusive": false
+              },
+              "amenities": [
+                "LOFT",
+                "WIFI"
+              ]
+            },
+            "actual": [
+              "TD02",
+              "TD03"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Q7 3-5tr",
+            "expected": [
+              "Q701",
+              "Q702"
+            ],
+            "criteria": {
+              "area": "Q7",
+              "price": {
+                "min": 3000000,
+                "max": 5000000
+              }
+            },
+            "actual": [
+              "Q701",
+              "Q702"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Tìm phòng Tân Bình tối đa 4 triệu có máy lạnh và chỗ để xe",
+            "expected": [],
+            "criteria": {
+              "area": "TB",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              },
+              "amenities": [
+                "AC",
+                "PARK"
+              ]
+            },
+            "actual": [],
+            "ok": true
+          },
+          {
+            "text": "Phú Nhuận 5 triệu có ban công",
+            "expected": [
+              "PN02"
+            ],
+            "criteria": {
+              "area": "PN",
+              "price": {
+                "max": 5000000,
+                "exclusive": false
+              },
+              "amenities": [
+                "BAL"
+              ]
+            },
+            "actual": [
+              "PN02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Quận 1 tối đa 6tr",
+            "expected": [
+              "Q101"
+            ],
+            "criteria": {
+              "area": "Q1",
+              "price": {
+                "max": 6000000,
+                "exclusive": false
+              }
+            },
+            "actual": [
+              "Q101"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Tìm trọ ở Q3 dưới 5 triệu có wifi",
+            "expected": [
+              "Q302"
+            ],
+            "criteria": {
+              "area": "Q3",
+              "price": {
+                "max": 5000000,
+                "exclusive": true
+              },
+              "amenities": [
+                "WIFI"
+              ]
+            },
+            "actual": [
+              "Q302"
+            ],
+            "ok": true
+          },
+          {
+            "text": "BT 4.000.000",
+            "expected": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              }
+            },
+            "actual": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Tìm phòng có điều hòa ở Tân Bình dưới 4 triệu",
+            "expected": [
+              "TB02"
+            ],
+            "criteria": {
+              "amenities": [
+                "AC"
+              ],
+              "area": "TB",
+              "price": {
+                "max": 4000000,
+                "exclusive": true
+              }
+            },
+            "actual": [
+              "TB02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Phòng ở Thủ Đức từ 2 đến 3 triệu",
+            "expected": [
+              "TD01",
+              "TD02"
+            ],
+            "criteria": {
+              "area": "TD",
+              "price": {
+                "min": 2000000,
+                "max": 3000000
+              }
+            },
+            "actual": [
+              "TD01",
+              "TD02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Gò Vấp tối đa 4,5 triệu có máy lạnh và ban công",
+            "expected": [
+              "GV03"
+            ],
+            "criteria": {
+              "area": "GV",
+              "price": {
+                "max": 4500000,
+                "exclusive": false
+              },
+              "amenities": [
+                "AC",
+                "BAL"
+              ]
+            },
+            "actual": [
+              "GV03"
+            ],
+            "ok": true
+          }
+        ]
+      }
+    },
+    "HMM": {
+      "micro": {
+        "precision": 0.9534883720930233,
+        "recall": 0.9503311258278145,
+        "f1": 0.9519071310116086,
+        "correct": 574,
+        "predicted": 602,
+        "support": 604
+      },
+      "per_type": {
+        "LOCATION": {
+          "precision": 0.9629629629629629,
+          "recall": 0.9629629629629629,
+          "f1": 0.9629629629629629,
+          "correct": 156,
+          "predicted": 162,
+          "support": 162
+        },
+        "PRICE": {
+          "precision": 0.9634146341463414,
+          "recall": 0.9753086419753086,
+          "f1": 0.9693251533742331,
+          "correct": 158,
+          "predicted": 164,
+          "support": 162
+        },
+        "AMENITY": {
+          "precision": 0.9420289855072463,
+          "recall": 0.9285714285714286,
+          "f1": 0.935251798561151,
+          "correct": 260,
+          "predicted": 276,
+          "support": 280
+        }
+      },
+      "exact": 0.9104477611940298,
+      "exact_count": 244,
+      "errors": [
+        {
+          "id": "G016-06-0",
+          "text": "Phòng trống Quận 7 từ 3tr đến 4tr, có gác xép với nhà vệ sinh riêng nha",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "Quận 7"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 33,
+              "text": "từ 3tr đến 4tr"
+            },
+            {
+              "type": "AMENITY",
+              "start": 38,
+              "end": 45,
+              "text": "gác xép"
+            },
+            {
+              "type": "AMENITY",
+              "start": 50,
+              "end": 67,
+              "text": "nhà vệ sinh riêng"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "Quận 7"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 33,
+              "text": "từ 3tr đến 4tr"
+            },
+            {
+              "type": "AMENITY",
+              "start": 38,
+              "end": 45,
+              "text": "gác xép"
+            },
+            {
+              "type": "AMENITY",
+              "start": 54,
+              "end": 67,
+              "text": "vệ sinh riêng"
+            }
+          ]
+        },
+        {
+          "id": "G016-06-1",
+          "text": "phong trong quan 7 tu 3tr den 4tr, co gac xep voi nha ve sinh rieng nha",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "quan 7"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 33,
+              "text": "tu 3tr den 4tr"
+            },
+            {
+              "type": "AMENITY",
+              "start": 38,
+              "end": 45,
+              "text": "gac xep"
+            },
+            {
+              "type": "AMENITY",
+              "start": 50,
+              "end": 67,
+              "text": "nha ve sinh rieng"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 12,
+              "end": 18,
+              "text": "quan 7"
+            },
+            {
+              "type": "PRICE",
+              "start": 19,
+              "end": 33,
+              "text": "tu 3tr den 4tr"
+            },
+            {
+              "type": "AMENITY",
+              "start": 38,
+              "end": 45,
+              "text": "gac xep"
+            },
+            {
+              "type": "AMENITY",
+              "start": 54,
+              "end": 67,
+              "text": "ve sinh rieng"
+            }
+          ]
+        },
+        {
+          "id": "G029-06-0",
+          "text": "Trọ Quận 1 4.000.000 còn trống không",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 10,
+              "text": "Quận 1"
+            },
+            {
+              "type": "PRICE",
+              "start": 11,
+              "end": 20,
+              "text": "4.000.000"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 8,
+              "text": "Quận"
+            },
+            {
+              "type": "PRICE",
+              "start": 9,
+              "end": 20,
+              "text": "1 4.000.000"
+            }
+          ]
+        },
+        {
+          "id": "G029-06-1",
+          "text": "tro quan 1 4.000.000 con trong khong",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 10,
+              "text": "quan 1"
+            },
+            {
+              "type": "PRICE",
+              "start": 11,
+              "end": 20,
+              "text": "4.000.000"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 8,
+              "text": "quan"
+            },
+            {
+              "type": "PRICE",
+              "start": 9,
+              "end": 20,
+              "text": "1 4.000.000"
+            }
+          ]
+        },
+        {
+          "id": "G029-07-0",
+          "text": "Trọ Q.1 4tr còn trống không",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 7,
+              "text": "Q.1"
+            },
+            {
+              "type": "PRICE",
+              "start": 8,
+              "end": 11,
+              "text": "4tr"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 6,
+              "text": "Q."
+            },
+            {
+              "type": "PRICE",
+              "start": 6,
+              "end": 11,
+              "text": "1 4tr"
+            }
+          ]
+        },
+        {
+          "id": "G029-07-1",
+          "text": "tro q.1 4tr con trong khong",
+          "gold": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 7,
+              "text": "q.1"
+            },
+            {
+              "type": "PRICE",
+              "start": 8,
+              "end": 11,
+              "text": "4tr"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "LOCATION",
+              "start": 4,
+              "end": 6,
+              "text": "q."
+            },
+            {
+              "type": "PRICE",
+              "start": 6,
+              "end": 11,
+              "text": "1 4tr"
+            }
+          ]
+        },
+        {
+          "id": "G057-04-0",
+          "text": "Có wi fi và nhà vệ sinh riêng nhé",
+          "gold": [
+            {
+              "type": "AMENITY",
+              "start": 3,
+              "end": 8,
+              "text": "wi fi"
+            },
+            {
+              "type": "AMENITY",
+              "start": 12,
+              "end": 29,
+              "text": "nhà vệ sinh riêng"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "AMENITY",
+              "start": 3,
+              "end": 8,
+              "text": "wi fi"
+            },
+            {
+              "type": "AMENITY",
+              "start": 16,
+              "end": 29,
+              "text": "vệ sinh riêng"
+            }
+          ]
+        },
+        {
+          "id": "G057-04-1",
+          "text": "co wi fi va nha ve sinh rieng nhe",
+          "gold": [
+            {
+              "type": "AMENITY",
+              "start": 3,
+              "end": 8,
+              "text": "wi fi"
+            },
+            {
+              "type": "AMENITY",
+              "start": 12,
+              "end": 29,
+              "text": "nha ve sinh rieng"
+            }
+          ],
+          "predicted": [
+            {
+              "type": "AMENITY",
+              "start": 3,
+              "end": 8,
+              "text": "wi fi"
+            },
+            {
+              "type": "AMENITY",
+              "start": 16,
+              "end": 29,
+              "text": "ve sinh rieng"
+            }
+          ]
+        }
+      ],
+      "median_ms": 0.0878,
+      "rooms": {
+        "correct": 16,
+        "total": 16,
+        "accuracy": 1.0,
+        "cases": [
+          {
+            "text": "Tìm phòng ở Bình Thạnh dưới 4 triệu, có máy lạnh.",
+            "expected": [
+              "BT02"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": true
+              },
+              "amenities": [
+                "AC"
+              ]
+            },
+            "actual": [
+              "BT02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Bình Thạnh tối đa 4 triệu",
+            "expected": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              }
+            },
+            "actual": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Bình Thạnh dưới 4 triệu",
+            "expected": [
+              "BT01",
+              "BT02",
+              "BT06"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": true
+              }
+            },
+            "actual": [
+              "BT01",
+              "BT02",
+              "BT06"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Bình Thạnh từ 3,8 đến 4,5 triệu có máy lạnh và ban công",
+            "expected": [
+              "BT03",
+              "BT04"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "min": 3800000,
+                "max": 4500000
+              },
+              "amenities": [
+                "AC",
+                "BAL"
+              ]
+            },
+            "actual": [
+              "BT03",
+              "BT04"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Go Vap 4tr co may lanh",
+            "expected": [
+              "GV02"
+            ],
+            "criteria": {
+              "area": "GV",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              },
+              "amenities": [
+                "AC"
+              ]
+            },
+            "actual": [
+              "GV02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Gò Vấp dưới 2 triệu",
+            "expected": [],
+            "criteria": {
+              "area": "GV",
+              "price": {
+                "max": 2000000,
+                "exclusive": true
+              }
+            },
+            "actual": [],
+            "ok": true
+          },
+          {
+            "text": "Thủ Đức tối đa 3.500.000 có gác và wifi",
+            "expected": [
+              "TD02",
+              "TD03"
+            ],
+            "criteria": {
+              "area": "TD",
+              "price": {
+                "max": 3500000,
+                "exclusive": false
+              },
+              "amenities": [
+                "LOFT",
+                "WIFI"
+              ]
+            },
+            "actual": [
+              "TD02",
+              "TD03"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Q7 3-5tr",
+            "expected": [
+              "Q701",
+              "Q702"
+            ],
+            "criteria": {
+              "area": "Q7",
+              "price": {
+                "min": 3000000,
+                "max": 5000000
+              }
+            },
+            "actual": [
+              "Q701",
+              "Q702"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Tìm phòng Tân Bình tối đa 4 triệu có máy lạnh và chỗ để xe",
+            "expected": [],
+            "criteria": {
+              "area": "TB",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              },
+              "amenities": [
+                "AC",
+                "PARK"
+              ]
+            },
+            "actual": [],
+            "ok": true
+          },
+          {
+            "text": "Phú Nhuận 5 triệu có ban công",
+            "expected": [
+              "PN02"
+            ],
+            "criteria": {
+              "area": "PN",
+              "price": {
+                "max": 5000000,
+                "exclusive": false
+              },
+              "amenities": [
+                "BAL"
+              ]
+            },
+            "actual": [
+              "PN02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Quận 1 tối đa 6tr",
+            "expected": [
+              "Q101"
+            ],
+            "criteria": {
+              "area": "Q1",
+              "price": {
+                "max": 6000000,
+                "exclusive": false
+              }
+            },
+            "actual": [
+              "Q101"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Tìm trọ ở Q3 dưới 5 triệu có wifi",
+            "expected": [
+              "Q302"
+            ],
+            "criteria": {
+              "area": "Q3",
+              "price": {
+                "max": 5000000,
+                "exclusive": true
+              },
+              "amenities": [
+                "WIFI"
+              ]
+            },
+            "actual": [
+              "Q302"
+            ],
+            "ok": true
+          },
+          {
+            "text": "BT 4.000.000",
+            "expected": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "criteria": {
+              "area": "BT",
+              "price": {
+                "max": 4000000,
+                "exclusive": false
+              }
+            },
+            "actual": [
+              "BT01",
+              "BT02",
+              "BT06",
+              "BT03"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Tìm phòng có điều hòa ở Tân Bình dưới 4 triệu",
+            "expected": [
+              "TB02"
+            ],
+            "criteria": {
+              "amenities": [
+                "AC"
+              ],
+              "area": "TB",
+              "price": {
+                "max": 4000000,
+                "exclusive": true
+              }
+            },
+            "actual": [
+              "TB02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Phòng ở Thủ Đức từ 2 đến 3 triệu",
+            "expected": [
+              "TD01",
+              "TD02"
+            ],
+            "criteria": {
+              "area": "TD",
+              "price": {
+                "min": 2000000,
+                "max": 3000000
+              }
+            },
+            "actual": [
+              "TD01",
+              "TD02"
+            ],
+            "ok": true
+          },
+          {
+            "text": "Gò Vấp tối đa 4,5 triệu có máy lạnh và ban công",
+            "expected": [
+              "GV03"
+            ],
+            "criteria": {
+              "area": "GV",
+              "price": {
+                "max": 4500000,
+                "exclusive": false
+              },
+              "amenities": [
+                "AC",
+                "BAL"
+              ]
+            },
+            "actual": [
+              "GV03"
+            ],
+            "ok": true
+          }
+        ]
+      }
+    }
+  }
+}

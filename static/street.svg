@@ -1,0 +1,51 @@
+<svg viewBox="0 0 440 182" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#def6f2"/><stop offset="1" stop-color="#effbf8"/></linearGradient>
+ <linearGradient id="leaf" x2=".7" y2="1"><stop stop-color="#7dd7a1"/><stop offset="1" stop-color="#22a488"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#327682"/><stop offset="1" stop-color="#164c60"/></linearGradient>
+ <g id="win"><rect width="24" height="31" rx="2" fill="#faf6da"/><path fill="url(#glass)" d="M2 2h20v27H2z"/><path fill="#a2dfd8" d="M3 3h7L3 20zm18 0h-6l6 16z"/><path stroke="#fffbeb" stroke-width="2" d="M12 1v29"/><path stroke="#d88961" stroke-width="3" d="M-2 31h28"/></g>
+ <g id="bal"><path fill="#c0e3d9" d="M0 2h37v12H0z" opacity=".45"/><path fill="none" stroke="#275c61" stroke-width="1.6" d="M0 13V1h37v12M6 1v12M12 1v12M18 1v12M24 1v12M30 1v12"/><path stroke="#fff8dc" stroke-width="4" d="M-3 14h43"/></g>
+ <g id="tree"><path d="M0 1c-14 0-20-13-16-26 4-12 5-36 17-36 12 0 12 21 17 37C21-8 13 1 0 1" fill="url(#leaf)"/><path d="M0 18v-58m0 29 10-11M0-20l-8-10" fill="none" stroke="#286865" stroke-width="2.4" stroke-linecap="round"/></g>
+ <g id="plant"><path d="M0 0Q-12-3-8-12-1-11 0 0Q-3-16 4-17 9-14 3-1Q7-10 12-9 13-3 0 0" fill="#229e79"/><path d="M-7-2H9L7 7H-5" fill="#f38e50"/></g>
+ <g id="bush"><path d="M0 0q0-19 13-14c5-23 27-20 28-3Q60-21 58 0" fill="url(#leaf)"/></g>
+</defs>
+<path d="M36 161Q25 105 91 89Q98 26 174 36Q210-6 267 28Q346 8 358 79Q411 93 399 161" fill="url(#sky)"/>
+<circle cx="310" cy="45" r="23" fill="#ffd287"/>
+<path fill="white" d="M65 76q4-9 16-8 10-20 25-6 20-4 24 14M279 58q5-9 15-7 12-22 29-4 19-2 23 11"/>
+<path fill="#cceee9" d="M6 164v-43h26v-15h11V85h19v27h19V86h34v78m200 0V82h23V67h16v29h16v17h22V95h16v30h19v39"/>
+<g fill="none" stroke="#378d8c" stroke-width="2" stroke-linecap="round"><path d="M132 36q6-1 10 5 2-7 8-8m-33 16q5 0 7 4 1-5 6-6M363 57q5-1 9 4 2-5 8-6"/></g>
+<ellipse cx="224" cy="165" rx="214" ry="6" fill="#bde3d9"/>
+<use href="#tree" transform="translate(70 144) scale(1.18)"/><use href="#tree" transform="translate(371 146) scale(.95)"/>
+<!-- Nhà bên trái -->
+<path d="M91 162V98l39-36 41 36v64" fill="#ffcc82"/><path d="M130 62h30l38 36h-29" fill="#d75a38"/>
+<path d="M86 101l44-41 44 41" fill="none" stroke="#fb8351" stroke-width="9" stroke-linejoin="round"/>
+<circle cx="130" cy="86" r="7" fill="#276672" stroke="#fff2cb" stroke-width="3"/>
+<use href="#win" x="101" y="104"/><use href="#win" x="137" y="104"/><path fill="#327779" d="M102 139h52v24h-52z"/><path stroke="#cdf2de" stroke-width="2" d="M128 140v22"/>
+<path d="M93 133h67l5 11H88" fill="#fb8055"/><path stroke="#fff3d6" stroke-width="7" d="M103 133l-3 11m17-11-1 11m15-11v11m14-11 2 11m10-11 3 11"/>
+<!-- Nhà xanh -->
+<path d="M261 161V80h80v81" fill="#78cfbe"/><path d="M341 80h13v81h-13" fill="#4db09e"/>
+<path fill="#235766" d="M253 86l15-18h75l16 18"/><path stroke="#33958f" stroke-width="5" d="M258 86h101"/>
+<use href="#win" x="276" y="95"/><use href="#win" x="310" y="95"/><use href="#bal" x="270" y="114"/><use href="#bal" x="304" y="114"/>
+<path fill="#255967" d="M281 163v-22h45v22"/><path stroke="#dbfff3" stroke-width="2" d="M304 142v21"/><use href="#plant" x="335" y="155"/>
+<!-- Nhà chính -->
+<path d="M169 163V73l44-31 45 31v90" fill="#fff5d6"/>
+<path d="M258 72h12v91h-12" fill="#efd0a9"/><path d="M213 43h23l38 32h-18" fill="#136968"/>
+<path fill="none" stroke="#008d80" stroke-width="10" stroke-linejoin="round" d="M161 79l52-38 50 38"/>
+<path d="M188 77h51" stroke="#ffbd73" stroke-width="3"/><circle cx="213" cy="64" r="6" fill="#2f7882"/>
+<use href="#win" x="181" y="84"/><use href="#win" x="222" y="84"/>
+<use href="#bal" x="174" y="103"/><use href="#bal" x="215" y="103"/>
+<use href="#plant" transform="translate(201 107) scale(.68)"/><use href="#plant" transform="translate(243 107) scale(.68)"/>
+<path d="M169 120h89" stroke="#ffc47e" stroke-width="4"/>
+<path d="M199 162v-21a14 14 0 0128 0v21" fill="url(#glass)"/><path d="M213 129v33" stroke="#e8f0d3" stroke-width="2"/>
+<path d="M192 162h42" stroke="#97b7ac" stroke-width="5"/>
+<use href="#plant" transform="translate(181 153) scale(1.4)"/><use href="#tree" transform="translate(257 151) scale(.76)"/>
+<use href="#bush" x="16" y="164"/><use href="#bush" x="51" y="164"/><use href="#bush" x="330" y="164"/><use href="#bush" transform="translate(374 164) scale(.85)"/>
+<use href="#tree" transform="translate(157 149) scale(.83)"/>
+<!-- Ghim địa điểm -->
+<path d="M250 53S230 34 230 20a20 20 0 1140 0c0 14-20 33-20 33" fill="#018776" stroke="#fff" stroke-width="3" transform="translate(0 3)"/>
+<circle cx="250" cy="23" r="7" fill="#fff"/>
+<path d="M35 164h370" stroke="#409d87" stroke-width="2" stroke-linecap="round"/>
+<!-- Xe đạp -->
+<g transform="translate(276 155)" stroke="#224754" stroke-width="2" fill="none" stroke-linejoin="round"><circle r="9"/><circle cx="32" r="9"/><path d="M0 0l11-13h16L14 0H0m14 0L9-18M32 0l-7-20h6" stroke="#f58a4d" stroke-width="2.6"/><path d="M4-18h10m11-2h8"/></g>
+<path d="M137 175h36m9 0h7m62 2h50" fill="none" stroke="#addfce" stroke-width="3" stroke-linecap="round"/>
+</svg>

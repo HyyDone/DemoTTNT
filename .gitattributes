@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Preserve exact bytes checked by experiment.py against artifacts/split.json.
+data/bio.jsonl -text -diff
+artifacts/hmm.json -text
+artifacts/crf.model binary

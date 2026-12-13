@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ {'/':'Tìm phòng','/rooms':'Quản lý phòng','/compare':'So sánh mô hình'}[page] }} · TrọMây</title>
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body data-page="{{page}}">
+{% macro icon(name) -%}<svg class="icon" aria-hidden="true"><use href="/static/icons.svg#{{name}}"/></svg>{%- endmacro %}
+<div class="shade" hidden></div>
+<aside>
+  <a href="/" class="brand"><img src="/static/logo.svg" alt="" width="40" height="40">Trọ<span>Mây</span></a>
+  <button type="button" class="primary new">{{icon('plus')}}Cuộc trò chuyện mới</button>
+  <nav>
+    {% for href,ic,label in [('/','chat','Chat tìm phòng'),('/rooms','building','Quản lý phòng'),('/compare','chart','So sánh mô hình')] %}
+    <a href="{{href}}" {% if page==href %}aria-current="page"{% endif %}>{{icon(ic)}}{{label}}</a>
+    {% endfor %}
+  </nav>
+  <section class="filters">
+    <h3>Tiêu chí tìm phòng</h3>
+    {% for id,ic,label in [('area','pin','Khu vực'),('price','wallet','Ngân sách'),('amenities','tiles','Tiện ích')] %}
+    <div class="criterion">{{icon(ic)}}<div>{{label}}<strong id="{{id}}">Chưa chọn</strong></div></div>
+    {% endfor %}
+  </section>
+  <div class="database">{{icon('db')}}{{ 'Dữ liệu mẫu · SQLite' if demo else 'Dữ liệu MySQL' }}</div>
+</aside>
+<main>
+  <header>
+    <button class="bare menu" aria-label="Mở trình đơn">{{icon('menu')}}</button>
+    <h1>{{ {'/':'Chat tìm phòng','/rooms':'Quản lý phòng','/compare':'So sánh mô hình'}[page] }}</h1>
+    {% if page=='/' %}
+    <div class="models"><span>Mô hình NLP</span><div role="group" aria-label="Mô hình NLP"><button data-model="CRF" aria-pressed="true">CRF</button><button data-model="HMM" aria-pressed="false">HMM</button></div></div>
+    {% elif page=='/rooms' %}<button class="primary add">{{icon('plus')}}Thêm phòng</button>{% endif %}
+  </header>
+  {% if page=='/' %}
+  <div class="mobile-summary" hidden></div>
+  <div class="thread">
+    <div class="welcome">
+      <img class="hero" src="/static/street.svg" alt="Dãy nhà nhỏ giữa những hàng cây" width="420" height="176">
+      <h2>Bạn muốn tìm phòng <span>ở đâu?</span></h2>
+      <p>Cho mình biết khu vực, ngân sách và tiện ích bạn cần nhé.</p>
+      <div class="examples">
+      {% for ic,title,sub,prompt in [
+        ('snow','Bình Thạnh','Dưới 4 triệu, có máy lạnh','Tìm phòng ở Bình Thạnh dưới 4 triệu, có máy lạnh.'),
+        ('sun','Gò Vấp','Tối đa 4,5 triệu, có ban công','Tìm phòng ở Gò Vấp tối đa 4,5 triệu, có ban công.'),
+        ('home','Thủ Đức','Từ 2 đến 3 triệu, có gác','Tìm phòng ở Thủ Đức từ 2 đến 3 triệu, có gác.')] %}
+        <button data-prompt="{{prompt}}"><span>{{icon(ic)}}</span>{{icon('arrow')}}<b>{{title}}</b><small>{{sub}}</small></button>
+      {% endfor %}
+      </div>
+    </div>
+    <div class="messages" aria-live="polite" hidden></div>
+  </div>
+  <footer>
+    <form id="composer">
+      <textarea aria-label="Tin nhắn" maxlength="500" required rows="1" placeholder="Nhập nhu cầu tìm phòng của bạn…"></textarea>
+      <button class="primary" aria-label="Gửi tin nhắn">{{icon('send')}}</button>
+    </form>
+    <small>Enter để gửi <i>·</i> Shift + Enter để xuống dòng</small>
+  </footer>
+  {% elif page=='/rooms' %}
+  <section class="scroll"><div class="content">
+    <div class="tools">
+      <label class="search">{{icon('search')}}<input id="search" placeholder="Tìm mã phòng, khu vực…" aria-label="Tìm mã phòng hoặc khu vực"></label>
+      <select id="status" aria-label="Lọc tình trạng"><option value="">Tất cả tình trạng</option><option value="true">Còn trống</option><option value="false">Đã thuê</option></select>
+      <span id="count"></span>
+    </div>
+    <div class="panel table-wrap">
+    <table class="rooms"><thead><tr><th>Mã phòng</th><th>Khu vực</th><th>Giá/tháng</th><th>Diện tích</th><th>Tiện ích</th><th>Tình trạng</th><th></th></tr></thead><tbody></tbody></table>
+    <p id="no-rooms" hidden>Không tìm thấy phòng.</p>
+    </div>
+  </div></section>
+  <dialog>
+    <form id="editor">
+      <h2></h2>
+      <div class="fields">
+        <label>Mã phòng<input name="code" maxlength="16" required pattern="[A-Za-z0-9_\-]+" placeholder="VD. BT07"></label>
+        <label>Khu vực<select name="area">{% for k,v in areas.items() %}<option value="{{k}}">{{v}}</option>{% endfor %}</select></label>
+        <label>Giá/tháng (đ)<input type="number" name="price" required min="1" max="2000000000"></label>
+        <label>Diện tích (m²)<input type="number" name="size" required min="0.1" max="99999.9" step="0.1"></label>
+      </div>
+      <fieldset><legend>Tiện ích</legend>
+      {% for k,v in amenities.items() %}<label><input type="checkbox" name="amenities" value="{{k}}">{{v}}</label>{% endfor %}
+      </fieldset>
+      <label><input type="checkbox" name="available" checked>Còn trống</label>
+      <p class="error" role="alert"></p>
+      <div class="actions"><button type="button" class="cancel">Hủy</button><button class="primary">Lưu phòng</button></div>
+    </form>
+  </dialog>
+  {% else %}
+  <section class="scroll"><div class="content compare">
+    <h2>Thử một câu tìm phòng</h2>
+    <form id="trial"><input maxlength="500" required aria-label="Câu cần so sánh" value="Tìm phòng ở Bình Thạnh dưới 4 triệu, có máy lạnh."><button class="primary">{{icon('chart')}}So sánh</button></form>
+    <div class="pair" id="output" aria-live="polite"></div>
+    <h2>Đánh giá trên tập kiểm thử</h2>
+    <div id="report"></div>
+  </div></section>
+  {% endif %}
+  <div id="notice" role="alert" hidden></div>
+</main>
+<script type="application/json" id="catalog">{{ dict(areas=areas,amenities=amenities)|tojson }}</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[
+  {"text":"Tìm phòng ở Bình Thạnh dưới 4 triệu, có máy lạnh.","expected":["BT02"]},
+  {"text":"Bình Thạnh tối đa 4 triệu","expected":["BT01","BT02","BT06","BT03"]},
+  {"text":"Bình Thạnh dưới 4 triệu","expected":["BT01","BT02","BT06"]},
+  {"text":"Bình Thạnh từ 3,8 đến 4,5 triệu có máy lạnh và ban công","expected":["BT03","BT04"]},
+  {"text":"Go Vap 4tr co may lanh","expected":["GV02"]},
+  {"text":"Gò Vấp dưới 2 triệu","expected":[]},
+  {"text":"Thủ Đức tối đa 3.500.000 có gác và wifi","expected":["TD02","TD03"]},
+  {"text":"Q7 3-5tr","expected":["Q701","Q702"]},
+  {"text":"Tìm phòng Tân Bình tối đa 4 triệu có máy lạnh và chỗ để xe","expected":[]},
+  {"text":"Phú Nhuận 5 triệu có ban công","expected":["PN02"]},
+  {"text":"Quận 1 tối đa 6tr","expected":["Q101"]},
+  {"text":"Tìm trọ ở Q3 dưới 5 triệu có wifi","expected":["Q302"]},
+  {"text":"BT 4.000.000","expected":["BT01","BT02","BT06","BT03"]},
+  {"text":"Tìm phòng có điều hòa ở Tân Bình dưới 4 triệu","expected":["TB02"]},
+  {"text":"Phòng ở Thủ Đức từ 2 đến 3 triệu","expected":["TD01","TD02"]},
+  {"text":"Gò Vấp tối đa 4,5 triệu có máy lạnh và ban công","expected":["GV03"]}
+]
